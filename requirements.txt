@@ -40,7 +40,7 @@ dask==2021.10.0
 datashape==0.5.4
 decorator==4.3.0
 defusedxml==0.5.0
-distributed==2021.10.0
+distributed==2026.1.0
 docutils==0.23.1
 entrypoints==0.2.3
 et-xmlfile==1.0.1
